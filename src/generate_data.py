@@ -1,5 +1,5 @@
 """
-load_statsbomb.py
+generate_data.py (StatsBomb edition)
 ------------------
 Pulls shot data from the StatsBomb open data library and writes:
   data/shots.csv     — one row per shot, ready for analysis.py + xg_model.py
@@ -7,7 +7,7 @@ Pulls shot data from the StatsBomb open data library and writes:
 
 Usage:
   pip install statsbombpy
-  python src/load_statsbomb.py
+  python src/generate_data.py
 
 By default this pulls ALL free competitions. To limit to one competition,
 set COMPETITION_ID + SEASON_ID below.
